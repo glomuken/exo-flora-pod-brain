@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="64" height="64" viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg">
+  <!-- Mars background -->
+  <circle cx="32" cy="32" r="30" fill="#CD5C5C" stroke="#B22222" stroke-width="2"/>
+  
+  <!-- Pod structure -->
+  <rect x="20" y="26" width="24" height="18" rx="4" fill="#4A90E2" stroke="#357ABD" stroke-width="1.5"/>
+  
+  <!-- Flora elements -->
+  <path d="M26 26 Q24 20 26 18 Q28 20 26 26" fill="#10B981" stroke="#059669" stroke-width="1"/>
+  <path d="M32 26 Q30 20 32 18 Q34 20 32 26" fill="#10B981" stroke="#059669" stroke-width="1"/>
+  <path d="M38 26 Q40 20 38 18 Q36 20 38 26" fill="#10B981" stroke="#059669" stroke-width="1"/>
+  
+  <!-- Technology core -->
+  <circle cx="28" cy="35" r="3" fill="#FFD700"/>
+  <circle cx="36" cy="35" r="3" fill="#FFD700"/>
+  <rect x="30" y="32" width="4" height="6" rx="1" fill="#FF6B35"/>
+  
+  <!-- Small connecting elements -->
+  <circle cx="50" cy="20" r="2" fill="#FF6B35" opacity="0.8"/>
+  <circle cx="48" cy="44" r="2" fill="#10B981" opacity="0.8"/>
+  <circle cx="16" cy="38" r="2" fill="#4A90E2" opacity="0.8"/>
+</svg>

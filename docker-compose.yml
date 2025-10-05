@@ -1,0 +1,42 @@
+version: '3.8'
+
+services:
+  # Exo Flora Smart Pod Backend
+  backend:
+    build: ./backend
+    container_name: exo-flora-backend
+    restart: unless-stopped
+    environment:
+      - ENVIRONMENT=production
+      - HOST=0.0.0.0
+      - PORT=8000
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./backend:/app
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+    networks:
+      - exo-flora-network
+
+  # Exo Flora Smart Pod Frontend
+  frontend:
+    build: ./frontend
+    container_name: exo-flora-frontend
+    restart: unless-stopped
+    ports:
+      - "80:80"
+    depends_on:
+      - backend
+    networks:
+      - exo-flora-network
+
+networks:
+  exo-flora-network:
+    driver: bridge
+
+volumes:
+  exo-flora-data:
